@@ -118,3 +118,5 @@ footer .wrap{gap:14px}
 @media(min-width:821px){.menu,.scrim{display:none!important}nav{display:flex}}
 @media(min-width:1400px){.wrap{max-width:1180px}@media(min-width:1130px){.shots{padding-left:calc((100vw - 1180px)/2 + 24px)}}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+
+*{-webkit-tap-highlight-color:transparent}
