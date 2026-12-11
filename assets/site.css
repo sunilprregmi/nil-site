@@ -1,0 +1,43 @@
+:root{--paper:#F6FBF8;--mint:#E3F2EB;--mint2:#CFEBDD;--forest:#0F3D2E;--green:#2E7D6B;--signal:#8FD9BE;--ink:#10241C;--muted:#4A5F56;--line:#CBE0D4;--btn:#0F3D2E;--btnink:#F6FBF8}
+@media (prefers-color-scheme:dark){:root{--paper:#0B1712;--mint:#12231B;--mint2:#1A3327;--forest:#BFEBD9;--green:#8FD9BE;--signal:#8FD9BE;--ink:#E6F3EC;--muted:#9DB5A9;--line:#24392E;--btn:#8FD9BE;--btnink:#0B1712}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;color:var(--forest);line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:var(--green)}a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font:700 20px "Bricolage Grotesque",sans-serif;color:var(--forest);text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:12px}
+nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-weight:500}nav a:hover{color:var(--forest)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:40px 0 72px}
+.hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:800}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:30em;margin:22px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--btn);color:var(--btnink)}
+.btn.alt{background:transparent;color:var(--forest);box-shadow:inset 0 0 0 2px var(--forest)}
+.btn:hover{filter:brightness(1.12)}
+.meta{margin-top:18px;color:var(--muted);font-size:15px}
+.stage{position:relative;aspect-ratio:1/1.05;border-radius:44% 56% 52% 48%/48% 44% 56% 52%;background:var(--mint);display:grid;place-items:center}
+.stage:before,.stage:after{content:"";position:absolute;border-radius:50%;border:10px solid var(--signal);border-color:var(--signal) transparent transparent transparent;opacity:.7}
+.stage:before{inset:6%;transform:rotate(-38deg)}.stage:after{inset:-4%;transform:rotate(-38deg);opacity:.4}
+.stage .ph{position:absolute;width:44%;border-radius:22px;box-shadow:0 18px 40px rgba(15,61,46,.25);border:6px solid var(--forest)}
+.stage .a{left:10%;top:12%;transform:rotate(-6deg)}.stage .b{right:8%;bottom:8%;transform:rotate(5deg);width:48%}
+section{padding:64px 0}
+section>.wrap>h2{font-size:clamp(30px,4vw,46px);margin-bottom:12px}
+.sub{color:var(--muted);max-width:34em;margin:0 0 36px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:4px 24px 24px;scroll-snap-type:x mandatory;margin:0 -24px}
+.shots img{height:min(64vh,560px);width:auto;border-radius:22px;scroll-snap-align:center;flex:none;border:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.feat div{padding:22px 0;border-top:2px solid var(--line)}
+.feat h3{font-size:22px;margin-bottom:8px}.feat p{margin:0;color:var(--muted)}
+.priv{background:var(--mint);border-radius:36px;padding:48px}
+.priv ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
+.priv li strong{display:block;font:700 20px "Bricolage Grotesque",sans-serif;color:var(--forest)}.priv li span{color:var(--muted)}
+.install{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.install>div{border:2px solid var(--line);border-radius:28px;padding:28px}
+.install h3{font-size:24px;margin-bottom:10px}.install p{margin:0 0 18px;color:var(--muted)}
+footer{padding:40px 0 56px;color:var(--muted);font-size:15px;border-top:2px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.page{max-width:720px;padding:24px 24px 72px}.page h1{font-size:44px;margin-bottom:24px}.page li{margin:0 0 14px}
+@media(max-width:820px){.hero,.feat,.install,.priv ul{grid-template-columns:1fr}.hero{padding-top:12px}.stage{max-width:420px;margin:0 auto;width:100%}.priv{padding:32px 24px}nav a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
