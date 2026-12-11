@@ -1,0 +1,44 @@
+{
+ "name": "Nil Player",
+ "short_name": "Nil Player",
+ "description": "A private, ad-free Android player for your own IPTV playlists and direct stream links.",
+ "id": "/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F6FBF8",
+ "theme_color": "#0F3D2E",
+ "orientation": "any",
+ "categories": [
+  "entertainment",
+  "video"
+ ],
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "assets/screens/2.jpg",
+   "sizes": "480x853",
+   "type": "image/jpeg",
+   "form_factor": "narrow"
+  }
+ ]
+}
