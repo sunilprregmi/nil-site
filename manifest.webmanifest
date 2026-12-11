@@ -35,10 +35,46 @@
  ],
  "screenshots": [
   {
+   "src": "assets/screens/1.jpg",
+   "sizes": "480x853",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Smooth, gesture-friendly video player"
+  },
+  {
    "src": "assets/screens/2.jpg",
    "sizes": "480x853",
    "type": "image/jpeg",
-   "form_factor": "narrow"
+   "form_factor": "narrow",
+   "label": "Organise all your playlists in one place"
+  },
+  {
+   "src": "assets/screens/3.jpg",
+   "sizes": "480x853",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Play direct links with custom headers"
+  },
+  {
+   "src": "assets/screens/4.jpg",
+   "sizes": "480x853",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Instant search across playlists"
+  },
+  {
+   "src": "assets/screens/5.jpg",
+   "sizes": "480x853",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Switch channels without leaving"
+  },
+  {
+   "src": "assets/screens/6.jpg",
+   "sizes": "480x853",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Private by design"
   }
  ]
 }
