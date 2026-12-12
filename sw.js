@@ -1,5 +1,5 @@
-const C="nil-v8",F=["./", "index.html", "privacy.html", "assets/site.css", "assets/site.js", "assets/logo.png", "favicon.ico", "assets/favicon.png", "assets/icon-192.png", "assets/icon-512.png", "assets/og.jpg", "assets/screens/1.jpg", "assets/screens/2.jpg", "assets/screens/3.jpg", "assets/screens/4.jpg", "assets/screens/5.jpg", "assets/screens/6.jpg"];
-self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting()))});
+const C="nil-v9",A=["./","index.html","privacy.html","assets/site.css","assets/site.js","assets/fonts/dm-sans.woff2","assets/fonts/bricolage.woff2","assets/logo.png","assets/qr.svg","assets/screens/hero-stream.jpg","assets/screens/hero-search.jpg","favicon.ico"];
+self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(A)).catch(()=>{}))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
-self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);if(r.method!=="GET"||u.origin!==location.origin)return;
-e.respondWith(fetch(r).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put(r,y))}return x}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||(r.mode==="navigate"?caches.match("index.html"):Response.error()))))});
+self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET"||new URL(r.url).origin!==location.origin)return;
+e.respondWith(fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res}).catch(()=>caches.match(r).then(x=>x||caches.match("index.html"))))});
