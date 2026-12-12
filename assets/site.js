@@ -15,7 +15,7 @@ if("IntersectionObserver"in window&&l.length){var o=new IntersectionObserver(fun
 /* release sync */
 function apply(r){if(!r||!r.tag)return;
 [].forEach.call(d.querySelectorAll("[data-apk]"),function(a){if(r.apk)a.href=r.apk});
-var v=$("ver");if(v)v.textContent="Latest version "+r.tag.replace(/^v/i,"")+(r.date?" ("+r.date+")":"")+". Free and open source. Needs Android 12 or newer.";
+var v=$("ver");if(v)v.textContent="v"+r.tag.replace(/^v/i,"")+(r.date?" · "+r.date:"")+" · Free and open source · Android 12 or newer";
 var dl=$("dl");if(dl){var s=dl.querySelector("span");if(s)s.textContent="Download APK "+r.tag.replace(/^v/i,"v")}
 var nt=$("notes");if(nt&&r.url)nt.href=r.url}
 var c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(e){}
